@@ -6,7 +6,6 @@
 
 <br>
 
-![Profile Views](https://komarev.com/ghpvc/?username=omarelsheikh5&style=flat&color=orange&label=PROFILE+VIEWS)
 [![LinkedIn](https://img.shields.io/badge/Omar%20Elsheikh-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/omar-elsheikh5)
 [![Gmail](https://img.shields.io/badge/Email%20Me-D14836?style=flat&logo=gmail&logoColor=white)](mailto:omar15555355@gmail.com)
 
@@ -28,25 +27,16 @@
 - 🎓 First-year **Computers & Information Technology (FCIT)** student at **Innovation University**.
 - 💻 Building strong programming fundamentals in **C++** (syntax, logic, and problem-solving).
 - 🤖 Learning **Python** with a long-term goal of specializing in **Artificial Intelligence**.
-- 💬 Ask me about **C++, Python, Computer Hardware, or AI Fundamentals**.
+- 💬 Ask me about **C++, Python, Computer Hardware, or AI**.
 - 📫 Reach out on LinkedIn: **[Omar Elsheikh](https://www.linkedin.com/in/omar-elsheikh5)** or via email: **omar15555355@gmail.com**.
 - 🤝 Always happy to connect with fellow students and developers!
-
-### 🏆 Certifications
-
-- **AI Fundamentals**
-- **Python Programming Basics**
-- **Computer Hardware Basics**
-- **Claude 101**
 
 <br>
 
 <div align="center">
 
 <a href="https://github.com/omarelsheikh5">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=omarelsheikh5&theme=nord_dark" width="32.5%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=omarelsheikh5&theme=nord_dark" width="32.5%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=omarelsheikh5&theme=nord_dark" width="32.5%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=omarelsheikh5&theme=nord_dark" width="48%" />
 </a>
 
 <details>
