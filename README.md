@@ -1,31 +1,43 @@
 <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:0284C7&height=180&section=header&text=Omar%20Elsheikh&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=FCIT%20Student%20%7C%20AI%20Enthusiast&descSize=18&descAlignY=60&descColor=BAE6FD" width="100%" />
+
 <a href="https://github.com/omarelsheikh5">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Hello+Coders!+I'm+Omar+Elsheikh;FCIT+Student+%7C+AI+Enthusiast" alt="Hello Coders" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Hello+Coders!+I'm+Omar+Elsheikh;Building+Strong+Foundations+in+C%2B%2B;Exploring+Python+%26+Artificial+Intelligence" alt="Typing SVG" />
 </a>
 
 <br>
 
-[![LinkedIn](https://img.shields.io/badge/Omar%20Elsheikh-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/omar-elsheikh5)
-[![Gmail](https://img.shields.io/badge/Email%20Me-D14836?style=flat&logo=gmail&logoColor=white)](mailto:omar15555355@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/omar-elsheikh5)
+[![Gmail](https://img.shields.io/badge/Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:omar15555355@gmail.com)
 
 </div>
 
-<hr></hr>
-
-![skills](https://img.shields.io/badge/-%F0%9F%9A%80%20Skills-orange)
-![semicolon](https://img.shields.io/badge/-%3A-orange)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white)
-![Python](https://img.shields.io/badge/Python-FFD43B?style=flat&logo=python&logoColor=darkgreen)
-![Git](https://img.shields.io/badge/Git-E44C30?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
-
-<br>
+---
 
 ### 👨‍💻 About Me
 
 - 🎓 First-year **Computers & Information Technology (FCIT)** student at **Innovation University**.
 - 💻 Building strong programming fundamentals in **C++** (syntax, logic, and problem-solving).
-- 🤖 Learning **Python** with a long-term goal of specializing in **Artificial Intelligence**.
-- 💬 Ask me about **C++, Python, Computer Hardware, or AI**.
-- 🤝 Always happy to connect with fellow students and developers!
+- 🤖 Learning **Python** steadily with a long-term goal of specializing in **Artificial Intelligence**.
+- 🤝 Always happy to connect with fellow students, collaborate on projects, and learn together!
+
+---
+
+### 🛠️ Tech Stack
+
+**Languages**  
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+**Version Control**  
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+---
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=omarelsheikh5&theme=tokyonight&hide_border=true&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub Streak" />
+
+</div>
